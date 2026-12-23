@@ -1,4 +1,12 @@
 #!/bin/bash
+# ==============================================================================
+# Project     : reagan-rnaseq-star
+# File        : scripts/star_index.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 #SBATCH --job-name=star_idx_gencode
 #SBATCH --partition=courses
 #SBATCH -N 1
