@@ -1,4 +1,12 @@
 #!/bin/bash
+# ==============================================================================
+# Project     : reagan-rnaseq-star
+# File        : scripts/submit_index.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 #SBATCH --job-name=p05_index_manager
 #SBATCH --partition=courses
 #SBATCH --nodes=1
